@@ -1,0 +1,661 @@
+[02:53:56] [INFO] Iniciando PSQ...
+[02:55:02] [INFO] Iniciando PSQ...
+[02:55:03] [SUCCESS] PSQ conectado como PSQ#7350
+[02:55:03] [INFO] Servidores conectados: 0
+[02:55:03] [INFO] Discord.js: 14.28.1
+[03:06:29] [INFO] Iniciando PSQ...
+[03:06:30] [SUCCESS] PSQ conectado como PSQ#7350
+[03:06:30] [INFO] Servidores conectados: 1
+[03:06:30] [INFO] Discord.js: 14.28.1
+[03:19:41] [INFO] Iniciando PSQ...
+[03:19:42] [SUCCESS] PSQ conectado como PSQ#7350
+[03:19:42] [INFO] Servidores conectados: 1
+[03:19:42] [INFO] Discord.js: 14.28.1
+[03:21:29] [INFO] Iniciando PSQ...
+[03:21:31] [SUCCESS] PSQ conectado como PSQ#7350
+[03:21:31] [INFO] Servidores conectados: 1
+[03:21:31] [INFO] Discord.js: 14.28.1
+[03:23:43] [INFO] Iniciando PSQ...
+[03:23:43] [SUCCESS] Comando cargado: /ping
+[03:23:44] [SUCCESS] PSQ conectado como PSQ#7350
+[03:23:44] [INFO] Servidores conectados: 1
+[03:23:44] [INFO] Comandos disponibles: 1
+[03:23:53] [INFO] Interacción recibida: /ping
+[03:23:53] [COMMAND] /ping ejecutado por psqmangel
+[03:26:19] [INFO] Iniciando PSQ...
+[03:26:20] [SUCCESS] Comando cargado: /ping
+[03:26:20] [SUCCESS] Comando cargado: /kick
+[03:26:21] [SUCCESS] PSQ conectado como PSQ#7350
+[03:26:21] [INFO] Servidores conectados: 1
+[03:26:21] [INFO] Comandos disponibles: 2
+[03:27:01] [INFO] Interacción recibida: /kick
+[03:27:15] [INFO] Interacción recibida: /kick
+[03:27:16] [EVENT] AutoMuteUs#5445 salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[03:27:16] [COMMAND] psqmangel expulsó a AutoMuteUs#5445. Motivo: pq si
+[03:28:26] [INFO] Iniciando PSQ...
+[03:28:26] [SUCCESS] Comando cargado: /ping
+[03:28:26] [SUCCESS] Comando cargado: /ban
+[03:28:26] [SUCCESS] Comando cargado: /kick
+[03:28:27] [SUCCESS] PSQ conectado como PSQ#7350
+[03:28:27] [INFO] Servidores conectados: 1
+[03:28:27] [INFO] Comandos disponibles: 3
+[03:28:55] [INFO] Interacción recibida: /ban
+[03:28:56] [EVENT] GiveawayBot#2381 salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[03:28:58] [COMMAND] psqmangel bloqueó a GiveawayBot#2381. Motivo: pq el manco no confio
+[03:31:05] [INFO] Iniciando PSQ...
+[03:31:05] [SUCCESS] Comando cargado: /ping
+[03:31:05] [SUCCESS] Comando cargado: /ban
+[03:31:05] [SUCCESS] Comando cargado: /kick
+[03:31:07] [SUCCESS] PSQ conectado como PSQ#7350
+[03:31:07] [INFO] Servidores conectados: 1
+[03:31:07] [INFO] Comandos disponibles: 3
+[03:31:29] [INFO] Interacción recibida: /ping
+[03:31:30] [COMMAND] /ping ejecutado por psqmangel
+[03:32:05] [INFO] Interacción recibida: /ping
+[03:32:05] [WARNING] dmizuky intentó utilizar /ping sin ser administrador.
+[03:38:42] [INFO] Iniciando PSQ...
+[03:38:42] [SUCCESS] Comando cargado: /ping
+[03:38:42] [SUCCESS] Comando cargado: /ban
+[03:38:42] [SUCCESS] Comando cargado: /kick
+[03:38:42] [SUCCESS] Comando cargado: /timeout
+[03:38:42] [SUCCESS] Comando cargado: /warn
+[03:38:43] [SUCCESS] PSQ conectado como PSQ#7350
+[03:38:43] [INFO] Servidores conectados: 1
+[03:38:43] [INFO] Comandos disponibles: 5
+[03:38:49] [INFO] Interacción recibida: /warn
+[03:39:03] [INFO] Interacción recibida: /warn
+[03:39:06] [COMMAND] psqmangel advirtió a gmaxghost. Advertencia #1. Motivo: me la come
+[03:41:46] [INFO] Iniciando PSQ...
+[03:41:46] [SUCCESS] Comando cargado: /ping
+[03:41:46] [SUCCESS] Comando cargado: /ban
+[03:41:46] [SUCCESS] Comando cargado: /kick
+[03:41:46] [SUCCESS] Comando cargado: /timeout
+[03:41:46] [SUCCESS] Comando cargado: /warn
+[03:41:46] [SUCCESS] Comando cargado: /warnings
+[03:41:48] [SUCCESS] PSQ conectado como PSQ#7350
+[03:41:48] [INFO] Servidores conectados: 1
+[03:41:48] [INFO] Comandos disponibles: 6
+[03:42:03] [INFO] Interacción recibida: /warnings
+[03:42:03] [COMMAND] Warnings consultados: gmaxghost (1 advertencias)
+[03:43:25] [INFO] Iniciando PSQ...
+[03:43:25] [SUCCESS] Comando cargado: /ping
+[03:43:25] [SUCCESS] Comando cargado: /ban
+[03:43:25] [SUCCESS] Comando cargado: /kick
+[03:43:25] [SUCCESS] Comando cargado: /timeout
+[03:43:25] [SUCCESS] Comando cargado: /unwarn
+[03:43:25] [SUCCESS] Comando cargado: /warn
+[03:43:25] [SUCCESS] Comando cargado: /warnings
+[03:43:26] [SUCCESS] PSQ conectado como PSQ#7350
+[03:43:26] [INFO] Servidores conectados: 1
+[03:43:26] [INFO] Comandos disponibles: 7
+[03:44:08] [INFO] Iniciando PSQ...
+[03:44:08] [SUCCESS] Comando cargado: /ping
+[03:44:08] [SUCCESS] Comando cargado: /ban
+[03:44:08] [SUCCESS] Comando cargado: /kick
+[03:44:08] [SUCCESS] Comando cargado: /timeout
+[03:44:08] [SUCCESS] Comando cargado: /unwarn
+[03:44:08] [SUCCESS] Comando cargado: /warn
+[03:44:08] [SUCCESS] Comando cargado: /warnings
+[03:44:09] [SUCCESS] PSQ conectado como PSQ#7350
+[03:44:09] [INFO] Servidores conectados: 1
+[03:44:09] [INFO] Comandos disponibles: 7
+[03:44:20] [INFO] Interacción recibida: /unwarn
+[03:44:21] [COMMAND] Advertencia #1 retirada de gmaxghost por psqmangel
+[03:47:24] [INFO] Iniciando PSQ...
+[03:47:24] [SUCCESS] Comando cargado: /ping
+[03:47:24] [SUCCESS] Comando cargado: /ban
+[03:47:24] [SUCCESS] Comando cargado: /kick
+[03:47:24] [SUCCESS] Comando cargado: /timeout
+[03:47:24] [SUCCESS] Comando cargado: /unwarn
+[03:47:24] [SUCCESS] Comando cargado: /warn
+[03:47:24] [SUCCESS] Comando cargado: /warnings
+[03:47:25] [SUCCESS] PSQ conectado como PSQ#7350
+[03:47:25] [INFO] Servidores conectados: 1
+[03:47:25] [INFO] Comandos disponibles: 7
+[03:47:34] [INFO] Interacción recibida: /warn
+[03:47:37] [COMMAND] psqmangel advirtió a .mrcris. Advertencia #1. Motivo: pol freco
+[03:47:54] [INFO] Interacción recibida: /unwarn
+[03:47:54] [COMMAND] Advertencia #1 retirada de .mrcris por psqmangel
+[03:48:58] [INFO] Iniciando PSQ...
+[03:48:58] [SUCCESS] Comando cargado: /ping
+[03:48:58] [SUCCESS] Comando cargado: /ban
+[03:48:58] [SUCCESS] Comando cargado: /clearwarnings
+[03:48:59] [SUCCESS] Comando cargado: /kick
+[03:48:59] [SUCCESS] Comando cargado: /timeout
+[03:48:59] [SUCCESS] Comando cargado: /unwarn
+[03:48:59] [SUCCESS] Comando cargado: /warn
+[03:48:59] [SUCCESS] Comando cargado: /warnings
+[03:48:59] [SUCCESS] PSQ conectado como PSQ#7350
+[03:48:59] [INFO] Servidores conectados: 1
+[03:48:59] [INFO] Comandos disponibles: 8
+[03:49:29] [INFO] Interacción recibida: /clearwarnings
+[03:49:47] [INFO] Interacción recibida: /clearwarnings
+[03:49:54] [INFO] Interacción recibida: /warn
+[03:49:55] [COMMAND] psqmangel advirtió a gmaxghost. Advertencia #1. Motivo: si
+[03:50:11] [INFO] Interacción recibida: /clearwarnings
+[03:50:12] [COMMAND] Historial de advertencias eliminado: gmaxghost (1 advertencias) por psqmangel
+[03:52:07] [INFO] Iniciando PSQ...
+[03:52:07] [SUCCESS] Comando cargado: /ping
+[03:52:07] [SUCCESS] Comando cargado: /ban
+[03:52:07] [SUCCESS] Comando cargado: /clearwarnings
+[03:52:07] [SUCCESS] Comando cargado: /kick
+[03:52:07] [SUCCESS] Comando cargado: /timeout
+[03:52:07] [SUCCESS] Comando cargado: /unwarn
+[03:52:07] [SUCCESS] Comando cargado: /warn
+[03:52:07] [SUCCESS] Comando cargado: /warnings
+[03:52:08] [SUCCESS] PSQ conectado como PSQ#7350
+[03:52:08] [INFO] Servidores conectados: 1
+[03:52:08] [INFO] Comandos disponibles: 8
+[03:55:18] [INFO] Iniciando PSQ...
+[03:55:18] [SUCCESS] Comando cargado: /ping
+[03:55:18] [SUCCESS] Comando cargado: /ban
+[03:55:18] [SUCCESS] Comando cargado: /clearwarnings
+[03:55:18] [SUCCESS] Comando cargado: /kick
+[03:55:18] [SUCCESS] Comando cargado: /modlogs
+[03:55:18] [SUCCESS] Comando cargado: /timeout
+[03:55:18] [SUCCESS] Comando cargado: /unwarn
+[03:55:18] [SUCCESS] Comando cargado: /warn
+[03:55:18] [SUCCESS] Comando cargado: /warnings
+[03:55:19] [SUCCESS] PSQ conectado como PSQ#7350
+[03:55:19] [INFO] Servidores conectados: 1
+[03:55:19] [INFO] Comandos disponibles: 9
+[03:55:27] [INFO] Interacción recibida: /modlogs
+[03:55:33] [INFO] Interacción recibida: /modlogs
+[03:55:43] [INFO] Interacción recibida: /modlogs
+[04:03:08] [INFO] Iniciando PSQ...
+[04:03:09] [SUCCESS] Comando cargado: /ping
+[04:03:09] [SUCCESS] Comando cargado: /ban
+[04:03:09] [SUCCESS] Comando cargado: /clearwarnings
+[04:03:09] [SUCCESS] Comando cargado: /kick
+[04:03:09] [SUCCESS] Comando cargado: /modlogs
+[04:03:09] [SUCCESS] Comando cargado: /timeout
+[04:03:09] [SUCCESS] Comando cargado: /unwarn
+[04:03:09] [SUCCESS] Comando cargado: /warn
+[04:03:09] [SUCCESS] Comando cargado: /warnings
+[04:03:10] [SUCCESS] PSQ conectado como PSQ#7350
+[04:03:10] [INFO] Servidores conectados: 1
+[04:03:10] [INFO] Comandos disponibles: 9
+[04:03:47] [INFO] Interacción recibida: /warn
+[04:03:50] [COMMAND] psqmangel advirtió a chantal9463. Advertencia #1. Motivo: Cuero, ancha
+[04:04:05] [INFO] Interacción recibida: /modlogs
+[04:07:20] [INFO] Iniciando PSQ...
+[04:07:20] [SUCCESS] Comando cargado: /ping
+[04:07:20] [SUCCESS] Comando cargado: /ban
+[04:07:20] [SUCCESS] Comando cargado: /clearwarnings
+[04:07:20] [SUCCESS] Comando cargado: /kick
+[04:07:20] [SUCCESS] Comando cargado: /modlogs
+[04:07:20] [SUCCESS] Comando cargado: /timeout
+[04:07:20] [SUCCESS] Comando cargado: /unwarn
+[04:07:20] [SUCCESS] Comando cargado: /warn
+[04:07:20] [SUCCESS] Comando cargado: /warnings
+[04:07:21] [SUCCESS] PSQ conectado como PSQ#7350
+[04:07:21] [INFO] Servidores conectados: 1
+[04:07:21] [INFO] Comandos disponibles: 9
+[04:07:28] [INFO] Interacción recibida: /modlogs
+[04:08:21] [INFO] Iniciando PSQ...
+[04:08:22] [SUCCESS] Comando cargado: /ping
+[04:08:22] [SUCCESS] Comando cargado: /ban
+[04:08:22] [SUCCESS] Comando cargado: /clearwarnings
+[04:08:22] [SUCCESS] Comando cargado: /kick
+[04:08:22] [SUCCESS] Comando cargado: /modlogs
+[04:08:22] [SUCCESS] Comando cargado: /timeout
+[04:08:22] [SUCCESS] Comando cargado: /unwarn
+[04:08:22] [SUCCESS] Comando cargado: /warn
+[04:08:22] [SUCCESS] Comando cargado: /warnings
+[04:08:23] [SUCCESS] PSQ conectado como PSQ#7350
+[04:08:23] [INFO] Servidores conectados: 1
+[04:08:23] [INFO] Comandos disponibles: 9
+[04:08:40] [INFO] Interacción recibida: /warn
+[04:08:42] [COMMAND] psqmangel advirtió a chantal9463. Advertencia #2. Motivo: klk
+[04:08:51] [INFO] Interacción recibida: /modlogs
+[04:19:21] [INFO] Iniciando PSQ...
+[04:19:21] [SUCCESS] Comando cargado: /ping
+[04:19:21] [SUCCESS] Comando cargado: /ban
+[04:19:21] [SUCCESS] Comando cargado: /clearwarnings
+[04:19:21] [SUCCESS] Comando cargado: /kick
+[04:19:21] [SUCCESS] Comando cargado: /modlogs
+[04:19:21] [SUCCESS] Comando cargado: /timeout
+[04:19:21] [SUCCESS] Comando cargado: /unwarn
+[04:19:21] [SUCCESS] Comando cargado: /warn
+[04:19:21] [SUCCESS] Comando cargado: /warnings
+[04:19:22] [SUCCESS] PSQ conectado como PSQ#7350
+[04:19:22] [INFO] Servidores conectados: 1
+[04:19:22] [INFO] Comandos disponibles: 9
+[04:19:55] [INFO] Interacción recibida: /warn
+[04:19:58] [COMMAND] psqmangel advirtió a llstylell. Advertencia #1. Motivo: klk
+[04:22:03] [INFO] Iniciando PSQ...
+[04:22:03] [SUCCESS] Comando cargado: /ping
+[04:22:03] [SUCCESS] Comando cargado: /ban
+[04:22:03] [SUCCESS] Comando cargado: /clearwarnings
+[04:22:03] [SUCCESS] Comando cargado: /kick
+[04:22:03] [SUCCESS] Comando cargado: /modlogs
+[04:22:03] [SUCCESS] Comando cargado: /timeout
+[04:22:03] [SUCCESS] Comando cargado: /unwarn
+[04:22:03] [SUCCESS] Comando cargado: /warn
+[04:22:03] [SUCCESS] Comando cargado: /warnings
+[04:22:04] [SUCCESS] PSQ conectado como PSQ#7350
+[04:22:04] [INFO] Servidores conectados: 1
+[04:22:04] [INFO] Comandos disponibles: 9
+[04:22:11] [INFO] Interacción recibida: /warn
+[04:22:12] [COMMAND] psqmangel advirtió a llstylell. Advertencia #2. Motivo: klk
+[04:22:21] [INFO] Interacción recibida: /modlogs
+[04:23:06] [INFO] Interacción recibida: /clearwarnings
+[04:23:07] [COMMAND] Historial de advertencias eliminado: chantal9463 (2 advertencias) por psqmangel
+[04:23:12] [INFO] Interacción recibida: /clearwarnings
+[04:23:12] [COMMAND] Historial de advertencias eliminado: llstylell (2 advertencias) por psqmangel
+[04:23:14] [INFO] Interacción recibida: /modlogs
+[04:24:29] [INFO] Iniciando PSQ...
+[04:24:29] [SUCCESS] Comando cargado: /ping
+[04:24:29] [SUCCESS] Comando cargado: /ban
+[04:24:29] [SUCCESS] Comando cargado: /clearwarnings
+[04:24:29] [SUCCESS] Comando cargado: /kick
+[04:24:29] [SUCCESS] Comando cargado: /modlogs
+[04:24:29] [SUCCESS] Comando cargado: /timeout
+[04:24:29] [SUCCESS] Comando cargado: /unwarn
+[04:24:29] [SUCCESS] Comando cargado: /warn
+[04:24:29] [SUCCESS] Comando cargado: /warnings
+[04:24:30] [SUCCESS] PSQ conectado como PSQ#7350
+[04:24:30] [INFO] Servidores conectados: 1
+[04:24:30] [INFO] Comandos disponibles: 9
+[04:24:37] [INFO] Interacción recibida: /kick
+[04:25:24] [INFO] Interacción recibida: /kick
+[04:25:37] [EVENT] Arcane#7800 salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[04:26:00] [INFO] Interacción recibida: /kick
+[04:26:12] [INFO] Interacción recibida: /kick
+[04:26:14] [EVENT] angelrojas21_ salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[04:26:14] [COMMAND] KICK: angelrojas21_ expulsado por psqmangel. Motivo: si
+[04:26:45] [INFO] Interacción recibida: /modlogs
+[04:26:49] [INFO] Interacción recibida: /modlogs
+[04:28:39] [INFO] Iniciando PSQ...
+[04:28:39] [SUCCESS] Comando cargado: /ping
+[04:28:39] [SUCCESS] Comando cargado: /ban
+[04:28:39] [SUCCESS] Comando cargado: /clearwarnings
+[04:28:39] [SUCCESS] Comando cargado: /kick
+[04:28:39] [SUCCESS] Comando cargado: /modlogs
+[04:28:39] [SUCCESS] Comando cargado: /timeout
+[04:28:39] [SUCCESS] Comando cargado: /unwarn
+[04:28:39] [SUCCESS] Comando cargado: /warn
+[04:28:39] [SUCCESS] Comando cargado: /warnings
+[04:28:40] [SUCCESS] PSQ conectado como PSQ#7350
+[04:28:40] [INFO] Servidores conectados: 1
+[04:28:40] [INFO] Comandos disponibles: 9
+[04:29:36] [INFO] Interacción recibida: /ban
+[04:29:38] [EVENT] edlesgespenstkiss salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[04:29:38] [COMMAND] BAN: edlesgespenstkiss bloqueado por psqmangel. Motivo: pq quiero
+[04:29:49] [INFO] Interacción recibida: /modlogs
+[04:30:52] [INFO] Iniciando PSQ...
+[04:30:52] [SUCCESS] Comando cargado: /ping
+[04:30:52] [SUCCESS] Comando cargado: /ban
+[04:30:52] [SUCCESS] Comando cargado: /clearwarnings
+[04:30:52] [SUCCESS] Comando cargado: /kick
+[04:30:52] [SUCCESS] Comando cargado: /modlogs
+[04:30:52] [SUCCESS] Comando cargado: /timeout
+[04:30:52] [SUCCESS] Comando cargado: /unban
+[04:30:52] [SUCCESS] Comando cargado: /unwarn
+[04:30:52] [SUCCESS] Comando cargado: /warn
+[04:30:52] [SUCCESS] Comando cargado: /warnings
+[04:30:53] [SUCCESS] PSQ conectado como PSQ#7350
+[04:30:53] [INFO] Servidores conectados: 1
+[04:30:53] [INFO] Comandos disponibles: 10
+[04:31:34] [INFO] Interacción recibida: /modlogs
+[04:34:12] [INFO] Iniciando PSQ...
+[04:34:13] [SUCCESS] Comando cargado: /ping
+[04:34:13] [SUCCESS] Comando cargado: /ban
+[04:34:13] [SUCCESS] Comando cargado: /clearwarnings
+[04:34:13] [SUCCESS] Comando cargado: /kick
+[04:34:13] [SUCCESS] Comando cargado: /modlogs
+[04:34:13] [SUCCESS] Comando cargado: /timeout
+[04:34:13] [SUCCESS] Comando cargado: /unban
+[04:34:13] [SUCCESS] Comando cargado: /unwarn
+[04:34:13] [SUCCESS] Comando cargado: /warn
+[04:34:13] [SUCCESS] Comando cargado: /warnings
+[04:34:14] [SUCCESS] PSQ conectado como PSQ#7350
+[04:34:14] [INFO] Servidores conectados: 1
+[04:34:14] [INFO] Comandos disponibles: 10
+[04:34:49] [INFO] Interacción recibida: /ban
+[04:35:28] [INFO] Interacción recibida: /ban
+[04:35:31] [EVENT] kayleduelista salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[04:35:31] [COMMAND] BAN: kayleduelista bloqueado por psqmangel. Motivo: pq quiero
+[04:36:02] [INFO] Interacción recibida: /modlogs
+[04:36:21] [INFO] Interacción recibida: /modlogs
+[04:38:26] [INFO] Iniciando PSQ...
+[04:38:26] [SUCCESS] Comando cargado: /ping
+[04:38:26] [SUCCESS] Comando cargado: /ban
+[04:38:26] [SUCCESS] Comando cargado: /clearwarnings
+[04:38:26] [SUCCESS] Comando cargado: /kick
+[04:38:26] [SUCCESS] Comando cargado: /modlogs
+[04:38:26] [SUCCESS] Comando cargado: /timeout
+[04:38:26] [SUCCESS] Comando cargado: /unban
+[04:38:26] [SUCCESS] Comando cargado: /unwarn
+[04:38:26] [SUCCESS] Comando cargado: /warn
+[04:38:26] [SUCCESS] Comando cargado: /warnings
+[04:38:28] [SUCCESS] PSQ conectado como PSQ#7350
+[04:38:28] [INFO] Servidores conectados: 1
+[04:38:28] [INFO] Comandos disponibles: 10
+[04:40:06] [INFO] Iniciando PSQ...
+[04:40:06] [SUCCESS] Comando cargado: /ping
+[04:40:06] [SUCCESS] Comando cargado: /ban
+[04:40:06] [SUCCESS] Comando cargado: /clearwarnings
+[04:40:06] [SUCCESS] Comando cargado: /kick
+[04:40:06] [SUCCESS] Comando cargado: /modlogs
+[04:40:06] [SUCCESS] Comando cargado: /timeout
+[04:40:06] [SUCCESS] Comando cargado: /unban
+[04:40:06] [SUCCESS] Comando cargado: /unwarn
+[04:40:06] [SUCCESS] Comando cargado: /warn
+[04:40:06] [SUCCESS] Comando cargado: /warnings
+[04:40:07] [SUCCESS] PSQ conectado como PSQ#7350
+[04:40:07] [INFO] Servidores conectados: 1
+[04:40:07] [INFO] Comandos disponibles: 10
+[04:41:01] [INFO] Iniciando PSQ...
+[04:41:01] [SUCCESS] Comando cargado: /ping
+[04:41:01] [SUCCESS] Comando cargado: /ban
+[04:41:01] [SUCCESS] Comando cargado: /clearwarnings
+[04:41:01] [SUCCESS] Comando cargado: /kick
+[04:41:01] [SUCCESS] Comando cargado: /modlogs
+[04:41:01] [SUCCESS] Comando cargado: /timeout
+[04:41:01] [SUCCESS] Comando cargado: /unban
+[04:41:01] [SUCCESS] Comando cargado: /unwarn
+[04:41:01] [SUCCESS] Comando cargado: /warn
+[04:41:01] [SUCCESS] Comando cargado: /warnings
+[04:41:02] [SUCCESS] PSQ conectado como PSQ#7350
+[04:41:02] [INFO] Servidores conectados: 1
+[04:41:02] [INFO] Comandos disponibles: 10
+[04:41:48] [INFO] Interacción recibida: /unban
+[04:42:44] [INFO] Interacción recibida: /ban
+[04:42:45] [EVENT] ldmkayle salió de [ℙ𝕊ℚ] - ℙ𝕖𝕣𝕣𝕚𝕥𝕠𝕤 𝕊𝕢𝕦𝕒𝕕
+[04:42:46] [COMMAND] BAN: ldmkayle bloqueado por psqmangel. Motivo: si
+[04:42:52] [INFO] Interacción recibida: /unban
+[04:42:53] [COMMAND] UNBAN: ldmkayle desbloqueado por psqmangel. Motivo: si
+[04:43:01] [INFO] Interacción recibida: /modlogs
+[04:44:05] [INFO] Iniciando PSQ...
+[04:44:06] [SUCCESS] Comando cargado: /ping
+[04:44:06] [SUCCESS] Comando cargado: /ban
+[04:44:06] [SUCCESS] Comando cargado: /clearwarnings
+[04:44:06] [SUCCESS] Comando cargado: /kick
+[04:44:06] [SUCCESS] Comando cargado: /modlogs
+[04:44:06] [SUCCESS] Comando cargado: /timeout
+[04:44:06] [SUCCESS] Comando cargado: /unban
+[04:44:06] [SUCCESS] Comando cargado: /unwarn
+[04:44:06] [SUCCESS] Comando cargado: /warn
+[04:44:06] [SUCCESS] Comando cargado: /warnings
+[04:44:07] [SUCCESS] PSQ conectado como PSQ#7350
+[04:44:07] [INFO] Servidores conectados: 1
+[04:44:07] [INFO] Comandos disponibles: 10
+[04:44:47] [INFO] Interacción recibida: /timeout
+[04:45:12] [INFO] Interacción recibida: /timeout
+[04:45:13] [COMMAND] TIMEOUT: sandyrg restringido por 15 minutos por psqmangel. Motivo: klk
+[04:45:18] [INFO] Interacción recibida: /modlogs
+[04:47:21] [INFO] Iniciando PSQ...
+[04:47:22] [SUCCESS] Comando cargado: /ping
+[04:47:22] [SUCCESS] Comando cargado: /ban
+[04:47:22] [SUCCESS] Comando cargado: /clearwarnings
+[04:47:22] [SUCCESS] Comando cargado: /kick
+[04:47:22] [SUCCESS] Comando cargado: /modlogs
+[04:47:22] [SUCCESS] Comando cargado: /timeout
+[04:47:22] [SUCCESS] Comando cargado: /unban
+[04:47:22] [SUCCESS] Comando cargado: /untimeout
+[04:47:22] [SUCCESS] Comando cargado: /unwarn
+[04:47:22] [SUCCESS] Comando cargado: /warn
+[04:47:22] [SUCCESS] Comando cargado: /warnings
+[04:47:22] [SUCCESS] PSQ conectado como PSQ#7350
+[04:47:22] [INFO] Servidores conectados: 1
+[04:47:22] [INFO] Comandos disponibles: 11
+[04:47:41] [INFO] Interacción recibida: /untimeout
+[04:47:42] [COMMAND] UNTIMEOUT: restricción retirada a sandyrg por psqmangel. Motivo: si
+[04:47:47] [INFO] Interacción recibida: /modlogs
+[04:48:51] [INFO] Iniciando PSQ...
+[04:48:51] [SUCCESS] Comando cargado: /ping
+[04:48:51] [SUCCESS] Comando cargado: /ban
+[04:48:51] [SUCCESS] Comando cargado: /clear
+[04:48:51] [SUCCESS] Comando cargado: /clearwarnings
+[04:48:51] [SUCCESS] Comando cargado: /kick
+[04:48:51] [SUCCESS] Comando cargado: /modlogs
+[04:48:51] [SUCCESS] Comando cargado: /timeout
+[04:48:51] [SUCCESS] Comando cargado: /unban
+[04:48:51] [SUCCESS] Comando cargado: /untimeout
+[04:48:51] [SUCCESS] Comando cargado: /unwarn
+[04:48:51] [SUCCESS] Comando cargado: /warn
+[04:48:51] [SUCCESS] Comando cargado: /warnings
+[04:48:52] [SUCCESS] PSQ conectado como PSQ#7350
+[04:48:52] [INFO] Servidores conectados: 1
+[04:48:52] [INFO] Comandos disponibles: 12
+[04:49:05] [INFO] Interacción recibida: /clear
+[04:49:06] [COMMAND] CLEAR: psqmangel eliminó 5 mensajes en #🔥ᴇɴᴛʀe ᴘᴀᴘᴀꜱɪᴛᴏꜱ🔥. Motivo: prueba
+[04:49:31] [INFO] Interacción recibida: /modlogs
+[04:57:31] [INFO] Iniciando PSQ...
+[04:57:31] [SUCCESS] Comando cargado: /ping
+[04:57:31] [SUCCESS] Comando cargado: /ban
+[04:57:31] [SUCCESS] Comando cargado: /clear
+[04:57:31] [SUCCESS] Comando cargado: /clearwarnings
+[04:57:31] [SUCCESS] Comando cargado: /kick
+[04:57:31] [SUCCESS] Comando cargado: /modlogs
+[04:57:31] [SUCCESS] Comando cargado: /timeout
+[04:57:31] [SUCCESS] Comando cargado: /unban
+[04:57:31] [SUCCESS] Comando cargado: /untimeout
+[04:57:31] [SUCCESS] Comando cargado: /unwarn
+[04:57:31] [SUCCESS] Comando cargado: /warn
+[04:57:31] [SUCCESS] Comando cargado: /warnings
+[04:57:32] [SUCCESS] PSQ conectado como PSQ#7350
+[04:57:32] [INFO] Servidores conectados: 1
+[04:57:32] [INFO] Comandos disponibles: 12
+[04:59:35] [INFO] Iniciando PSQ...
+[04:59:36] [SUCCESS] Comando cargado: /ping
+[04:59:36] [SUCCESS] Comando cargado: /ban
+[04:59:36] [SUCCESS] Comando cargado: /clear
+[04:59:36] [SUCCESS] Comando cargado: /clearwarnings
+[04:59:36] [SUCCESS] Comando cargado: /kick
+[04:59:36] [SUCCESS] Comando cargado: /modlogs
+[04:59:36] [SUCCESS] Comando cargado: /timeout
+[04:59:36] [SUCCESS] Comando cargado: /unban
+[04:59:36] [SUCCESS] Comando cargado: /untimeout
+[04:59:36] [SUCCESS] Comando cargado: /unwarn
+[04:59:36] [SUCCESS] Comando cargado: /warn
+[04:59:36] [SUCCESS] Comando cargado: /warnings
+[04:59:37] [SUCCESS] PSQ conectado como PSQ#7350
+[04:59:37] [INFO] Servidores conectados: 1
+[04:59:37] [INFO] Comandos disponibles: 12
+[05:01:44] [INFO] Interacción recibida: /warn
+[05:01:44] [INFO] dmizuky ejecutó /warn | Rango: MOD | Permiso: moderation.warn
+[05:01:47] [COMMAND] dmizuky advirtió a sandyrg. Advertencia #1. Motivo: eo
+[05:03:36] [INFO] Iniciando PSQ...
+[05:03:37] [SUCCESS] Comando cargado: /ping
+[05:03:37] [SUCCESS] Comando cargado: /ban
+[05:03:37] [SUCCESS] Comando cargado: /clear
+[05:03:37] [SUCCESS] Comando cargado: /clearwarnings
+[05:03:37] [SUCCESS] Comando cargado: /kick
+[05:03:37] [SUCCESS] Comando cargado: /modlogs
+[05:03:37] [SUCCESS] Comando cargado: /timeout
+[05:03:37] [SUCCESS] Comando cargado: /unban
+[05:03:37] [SUCCESS] Comando cargado: /untimeout
+[05:03:37] [SUCCESS] Comando cargado: /unwarn
+[05:03:37] [SUCCESS] Comando cargado: /warn
+[05:03:37] [SUCCESS] Comando cargado: /warnings
+[05:03:37] [SUCCESS] PSQ conectado como PSQ#7350
+[05:03:37] [INFO] Servidores conectados: 1
+[05:03:37] [INFO] Comandos disponibles: 12
+[05:04:10] [INFO] Interacción recibida: /clear
+[05:04:10] [INFO] dmizuky ejecutó /clear | Rango: MOD | Permiso: moderation.clear
+[05:04:10] [COMMAND] CLEAR: dmizuky eliminó 1 mensajes en #🌎ɢᴇɴᴇʀᴀʟ🌎. Motivo: 1
+[05:05:12] [INFO] Iniciando PSQ...
+[05:05:12] [SUCCESS] Comando cargado: /ping
+[05:05:12] [SUCCESS] Comando cargado: /ban
+[05:05:12] [SUCCESS] Comando cargado: /clear
+[05:05:12] [SUCCESS] Comando cargado: /clearwarnings
+[05:05:12] [SUCCESS] Comando cargado: /kick
+[05:05:12] [SUCCESS] Comando cargado: /modlogs
+[05:05:12] [SUCCESS] Comando cargado: /timeout
+[05:05:12] [SUCCESS] Comando cargado: /unban
+[05:05:12] [SUCCESS] Comando cargado: /untimeout
+[05:05:12] [SUCCESS] Comando cargado: /unwarn
+[05:05:12] [SUCCESS] Comando cargado: /warn
+[05:05:12] [SUCCESS] Comando cargado: /warnings
+[05:05:14] [SUCCESS] PSQ conectado como PSQ#7350
+[05:05:14] [INFO] Servidores conectados: 1
+[05:05:14] [INFO] Comandos disponibles: 12
+[05:05:56] [INFO] Iniciando PSQ...
+[05:05:56] [SUCCESS] Comando cargado: /ping
+[05:05:56] [SUCCESS] Comando cargado: /ban
+[05:05:56] [SUCCESS] Comando cargado: /clear
+[05:05:56] [SUCCESS] Comando cargado: /clearwarnings
+[05:05:56] [SUCCESS] Comando cargado: /kick
+[05:05:56] [SUCCESS] Comando cargado: /modlogs
+[05:05:56] [SUCCESS] Comando cargado: /timeout
+[05:05:56] [SUCCESS] Comando cargado: /unban
+[05:05:56] [SUCCESS] Comando cargado: /untimeout
+[05:05:56] [SUCCESS] Comando cargado: /unwarn
+[05:05:56] [SUCCESS] Comando cargado: /warn
+[05:05:56] [SUCCESS] Comando cargado: /warnings
+[05:05:58] [SUCCESS] PSQ conectado como PSQ#7350
+[05:05:58] [INFO] Servidores conectados: 1
+[05:05:58] [INFO] Comandos disponibles: 12
+[05:06:33] [INFO] Iniciando PSQ...
+[05:06:33] [SUCCESS] Comando cargado: /ping
+[05:06:33] [SUCCESS] Comando cargado: /ban
+[05:06:33] [SUCCESS] Comando cargado: /clear
+[05:06:33] [SUCCESS] Comando cargado: /clearwarnings
+[05:06:33] [SUCCESS] Comando cargado: /kick
+[05:06:33] [SUCCESS] Comando cargado: /modlogs
+[05:06:33] [SUCCESS] Comando cargado: /timeout
+[05:06:33] [SUCCESS] Comando cargado: /unban
+[05:06:33] [SUCCESS] Comando cargado: /untimeout
+[05:06:33] [SUCCESS] Comando cargado: /unwarn
+[05:06:33] [SUCCESS] Comando cargado: /warn
+[05:06:33] [SUCCESS] Comando cargado: /warnings
+[05:06:34] [SUCCESS] PSQ conectado como PSQ#7350
+[05:06:34] [INFO] Servidores conectados: 1
+[05:06:34] [INFO] Comandos disponibles: 12
+[05:07:03] [INFO] Iniciando PSQ...
+[05:07:04] [SUCCESS] Comando cargado: /ping
+[05:07:04] [SUCCESS] Comando cargado: /ban
+[05:07:04] [SUCCESS] Comando cargado: /clear
+[05:07:04] [SUCCESS] Comando cargado: /clearwarnings
+[05:07:04] [SUCCESS] Comando cargado: /kick
+[05:07:04] [SUCCESS] Comando cargado: /modlogs
+[05:07:04] [SUCCESS] Comando cargado: /timeout
+[05:07:04] [SUCCESS] Comando cargado: /unban
+[05:07:04] [SUCCESS] Comando cargado: /untimeout
+[05:07:04] [SUCCESS] Comando cargado: /unwarn
+[05:07:04] [SUCCESS] Comando cargado: /warn
+[05:07:04] [SUCCESS] Comando cargado: /warnings
+[05:07:04] [SUCCESS] PSQ conectado como PSQ#7350
+[05:07:04] [INFO] Servidores conectados: 1
+[05:07:04] [INFO] Comandos disponibles: 12
+[05:07:52] [INFO] Iniciando PSQ...
+[05:07:52] [SUCCESS] Comando cargado: /ping
+[05:07:52] [SUCCESS] Comando cargado: /ban
+[05:07:52] [SUCCESS] Comando cargado: /clear
+[05:07:52] [SUCCESS] Comando cargado: /clearwarnings
+[05:07:52] [SUCCESS] Comando cargado: /kick
+[05:07:52] [SUCCESS] Comando cargado: /modlogs
+[05:07:52] [SUCCESS] Comando cargado: /timeout
+[05:07:52] [SUCCESS] Comando cargado: /unban
+[05:07:52] [SUCCESS] Comando cargado: /untimeout
+[05:07:52] [SUCCESS] Comando cargado: /unwarn
+[05:07:52] [SUCCESS] Comando cargado: /warn
+[05:07:52] [SUCCESS] Comando cargado: /warnings
+[05:07:53] [SUCCESS] PSQ conectado como PSQ#7350
+[05:07:53] [INFO] Servidores conectados: 1
+[05:07:53] [INFO] Comandos disponibles: 12
+[05:08:35] [INFO] Iniciando PSQ...
+[05:08:35] [SUCCESS] Comando cargado: /ping
+[05:08:35] [SUCCESS] Comando cargado: /ban
+[05:08:35] [SUCCESS] Comando cargado: /clear
+[05:08:35] [SUCCESS] Comando cargado: /clearwarnings
+[05:08:35] [SUCCESS] Comando cargado: /kick
+[05:08:35] [SUCCESS] Comando cargado: /modlogs
+[05:08:35] [SUCCESS] Comando cargado: /timeout
+[05:08:35] [SUCCESS] Comando cargado: /unban
+[05:08:35] [SUCCESS] Comando cargado: /untimeout
+[05:08:35] [SUCCESS] Comando cargado: /unwarn
+[05:08:35] [SUCCESS] Comando cargado: /warn
+[05:08:35] [SUCCESS] Comando cargado: /warnings
+[05:08:36] [SUCCESS] PSQ conectado como PSQ#7350
+[05:08:36] [INFO] Servidores conectados: 1
+[05:08:36] [INFO] Comandos disponibles: 12
+[05:09:27] [INFO] Iniciando PSQ...
+[05:09:27] [SUCCESS] Comando cargado: /ping
+[05:09:27] [SUCCESS] Comando cargado: /ban
+[05:09:27] [SUCCESS] Comando cargado: /clear
+[05:09:27] [SUCCESS] Comando cargado: /clearwarnings
+[05:09:27] [SUCCESS] Comando cargado: /kick
+[05:09:27] [SUCCESS] Comando cargado: /modlogs
+[05:09:28] [SUCCESS] Comando cargado: /timeout
+[05:09:28] [SUCCESS] Comando cargado: /unban
+[05:09:28] [SUCCESS] Comando cargado: /untimeout
+[05:09:28] [SUCCESS] Comando cargado: /unwarn
+[05:09:28] [SUCCESS] Comando cargado: /warn
+[05:09:28] [SUCCESS] Comando cargado: /warnings
+[05:09:29] [SUCCESS] PSQ conectado como PSQ#7350
+[05:09:29] [INFO] Servidores conectados: 1
+[05:09:29] [INFO] Comandos disponibles: 12
+[05:10:00] [INFO] Iniciando PSQ...
+[05:10:00] [SUCCESS] Comando cargado: /ping
+[05:10:00] [SUCCESS] Comando cargado: /ban
+[05:10:00] [SUCCESS] Comando cargado: /clear
+[05:10:00] [SUCCESS] Comando cargado: /clearwarnings
+[05:10:00] [SUCCESS] Comando cargado: /kick
+[05:10:00] [SUCCESS] Comando cargado: /modlogs
+[05:10:00] [SUCCESS] Comando cargado: /timeout
+[05:10:00] [SUCCESS] Comando cargado: /unban
+[05:10:00] [SUCCESS] Comando cargado: /untimeout
+[05:10:00] [SUCCESS] Comando cargado: /unwarn
+[05:10:00] [SUCCESS] Comando cargado: /warn
+[05:10:00] [SUCCESS] Comando cargado: /warnings
+[05:10:01] [SUCCESS] PSQ conectado como PSQ#7350
+[05:10:01] [INFO] Servidores conectados: 1
+[05:10:01] [INFO] Comandos disponibles: 12
+[05:10:44] [INFO] Iniciando PSQ...
+[05:10:44] [SUCCESS] Comando cargado: /ping
+[05:10:44] [SUCCESS] Comando cargado: /ban
+[05:10:44] [SUCCESS] Comando cargado: /clear
+[05:10:44] [SUCCESS] Comando cargado: /clearwarnings
+[05:10:44] [SUCCESS] Comando cargado: /kick
+[05:10:44] [SUCCESS] Comando cargado: /modlogs
+[05:10:44] [SUCCESS] Comando cargado: /timeout
+[05:10:44] [SUCCESS] Comando cargado: /unban
+[05:10:44] [SUCCESS] Comando cargado: /untimeout
+[05:10:44] [SUCCESS] Comando cargado: /unwarn
+[05:10:44] [SUCCESS] Comando cargado: /warn
+[05:10:44] [SUCCESS] Comando cargado: /warnings
+[05:10:45] [SUCCESS] PSQ conectado como PSQ#7350
+[05:10:45] [INFO] Servidores conectados: 1
+[05:10:45] [INFO] Comandos disponibles: 12
+[05:13:02] [INFO] Iniciando PSQ...
+[05:13:02] [SUCCESS] Comando cargado: /ping
+[05:13:02] [SUCCESS] Comando cargado: /ban
+[05:13:02] [SUCCESS] Comando cargado: /clear
+[05:13:02] [SUCCESS] Comando cargado: /clearwarnings
+[05:13:02] [SUCCESS] Comando cargado: /kick
+[05:13:02] [SUCCESS] Comando cargado: /modlogs
+[05:13:02] [SUCCESS] Comando cargado: /timeout
+[05:13:02] [SUCCESS] Comando cargado: /unban
+[05:13:02] [SUCCESS] Comando cargado: /untimeout
+[05:13:02] [SUCCESS] Comando cargado: /unwarn
+[05:13:02] [SUCCESS] Comando cargado: /warn
+[05:13:02] [SUCCESS] Comando cargado: /warnings
+[05:13:03] [SUCCESS] PSQ conectado como PSQ#7350
+[05:13:03] [INFO] Servidores conectados: 1
+[05:13:03] [INFO] Comandos disponibles: 12
+[05:18:19] [INFO] Iniciando PSQ...
+[05:18:19] [SUCCESS] Comando cargado: /ping
+[05:18:19] [SUCCESS] Comando cargado: /ban
+[05:18:19] [SUCCESS] Comando cargado: /clear
+[05:18:19] [SUCCESS] Comando cargado: /clearwarnings
+[05:18:19] [SUCCESS] Comando cargado: /kick
+[05:18:19] [SUCCESS] Comando cargado: /modlogs
+[05:18:19] [SUCCESS] Comando cargado: /timeout
+[05:18:19] [SUCCESS] Comando cargado: /unban
+[05:18:19] [SUCCESS] Comando cargado: /untimeout
+[05:18:19] [SUCCESS] Comando cargado: /unwarn
+[05:18:19] [SUCCESS] Comando cargado: /warn
+[05:18:19] [SUCCESS] Comando cargado: /warnings
+[05:18:20] [SUCCESS] PSQ conectado como PSQ#7350
+[05:18:20] [INFO] Servidores conectados: 1
+[05:18:20] [INFO] Comandos disponibles: 12
+[05:18:31] [INFO] Interacción recibida: /warn
+[05:18:31] [WARNING] psqmangel intentó utilizar /warn sin rango PSQ.
+[05:19:00] [INFO] Interacción recibida: /warn
+[05:19:00] [INFO] psqmangel ejecutó /warn | Rango: GOD | Permiso: moderation.warn
+[05:19:02] [COMMAND] psqmangel advirtió a psq_mandy29. Advertencia #1. Motivo: klk
+[05:19:22] [INFO] Interacción recibida: /modlogs
+[05:19:22] [INFO] psqmangel ejecutó /modlogs | Rango: GOD | Permiso: moderation.logs

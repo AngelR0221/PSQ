@@ -1,0 +1,149 @@
+{
+    "TEST_GUILD": [
+        {
+            "id": "1795749507552",
+            "action": "WARN",
+            "userId": "TEST_USER",
+            "userTag": "UsuarioPrueba",
+            "moderatorId": "TEST_MOD",
+            "moderatorTag": "ModeradorPrueba",
+            "reason": "Prueba del sistema",
+            "duration": null,
+            "timestamp": "2026-11-27T03:18:27.552Z"
+        }
+    ],
+    "789496618848092220": [
+        {
+            "id": "1795749731105",
+            "action": "WARN",
+            "userId": "931540552648904725",
+            "userTag": "llstylell",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "klk",
+            "duration": null,
+            "timestamp": "2026-11-27T03:22:11.106Z"
+        },
+        {
+            "id": "1795749974498",
+            "action": "KICK",
+            "userId": "599062574708817924",
+            "userTag": "angelrojas21_",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "si",
+            "duration": null,
+            "timestamp": "2026-11-27T03:26:14.498Z"
+        },
+        {
+            "id": "1795750178490",
+            "action": "BAN",
+            "userId": "660954866503385131",
+            "userTag": "edlesgespenstkiss",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "pq quiero",
+            "duration": null,
+            "timestamp": "2026-11-27T03:29:38.490Z"
+        },
+        {
+            "id": "1795750531429",
+            "action": "BAN",
+            "userId": "659026199376297985",
+            "userTag": "kayleduelista",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "pq quiero",
+            "duration": null,
+            "timestamp": "2026-11-27T03:35:31.429Z"
+        },
+        {
+            "id": "1795750966002",
+            "action": "BAN",
+            "userId": "1340731664208494592",
+            "userTag": "ldmkayle",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "si",
+            "duration": null,
+            "timestamp": "2026-11-27T03:42:46.002Z"
+        },
+        {
+            "id": "1795750973791",
+            "action": "UNBAN",
+            "userId": "1340731664208494592",
+            "userTag": "ldmkayle",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "si",
+            "duration": null,
+            "timestamp": "2026-11-27T03:42:53.791Z"
+        },
+        {
+            "id": "1795751113614",
+            "action": "TIMEOUT",
+            "userId": "1038282139013234708",
+            "userTag": "sandyrg",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "klk",
+            "duration": "15 minutos",
+            "timestamp": "2026-11-27T03:45:13.614Z"
+        },
+        {
+            "id": "1795751262576",
+            "action": "UNTIMEOUT",
+            "userId": "1038282139013234708",
+            "userTag": "sandyrg",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "si",
+            "duration": null,
+            "timestamp": "2026-11-27T03:47:42.576Z"
+        },
+        {
+            "id": "1795751346187",
+            "action": "CLEAR",
+            "userId": "824641467037122610",
+            "userTag": "#🔥ᴇɴᴛʀe ᴘᴀᴘᴀꜱɪᴛᴏꜱ🔥",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "prueba",
+            "duration": "5 mensajes",
+            "timestamp": "2026-11-27T03:49:06.187Z"
+        },
+        {
+            "id": "1795752104518",
+            "action": "WARN",
+            "userId": "1038282139013234708",
+            "userTag": "sandyrg",
+            "moderatorId": "346364011979472897",
+            "moderatorTag": "dmizuky",
+            "reason": "eo",
+            "duration": null,
+            "timestamp": "2026-11-27T04:01:44.518Z"
+        },
+        {
+            "id": "1795752250900",
+            "action": "CLEAR",
+            "userId": "824650119873036288",
+            "userTag": "#🌎ɢᴇɴᴇʀᴀʟ🌎",
+            "moderatorId": "346364011979472897",
+            "moderatorTag": "dmizuky",
+            "reason": "1",
+            "duration": "1 mensajes",
+            "timestamp": "2026-11-27T04:04:10.900Z"
+        },
+        {
+            "id": "1795753140368",
+            "action": "WARN",
+            "userId": "476432968819277835",
+            "userTag": "psq_mandy29",
+            "moderatorId": "487064828913909776",
+            "moderatorTag": "psqmangel",
+            "reason": "klk",
+            "duration": null,
+            "timestamp": "2026-11-27T04:19:00.368Z"
+        }
+    ]
+}
