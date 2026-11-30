@@ -251,6 +251,24 @@
             "saidById": "722474859636064276",
             "registeredById": "753483051094507601",
             "createdAt": "2026-11-30T03:43:37.144Z"
+        },
+        {
+            "word": "Yo hable llorando, pero no estaba llorando",
+            "saidById": "753483051094507601",
+            "registeredById": "753483051094507601",
+            "createdAt": "2026-11-30T03:43:59.370Z"
+        },
+        {
+            "word": "alzheimer (Alsalmer)",
+            "saidById": "346364011979472897",
+            "registeredById": "753483051094507601",
+            "createdAt": "2026-11-30T03:44:34.693Z"
+        },
+        {
+            "word": "A mielda sabe esa mielda",
+            "saidById": "688398665307389987",
+            "registeredById": "753483051094507601",
+            "createdAt": "2026-11-30T03:44:49.816Z"
         }
     ]
 }
