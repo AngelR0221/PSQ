@@ -10,6 +10,7 @@ import {
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { randomInt } from 'node:crypto';
 
 import logger from './logger.js';
 
@@ -17,6 +18,15 @@ import {
     getMemberRank,
     hasPermission
 } from './utils/permissions.js';
+
+import {
+    getGuildConfig
+} from './utils/guildConfig.js';
+
+import {
+    addXp,
+    recordMessage
+} from './utils/levelSystem.js';
 
 logger.info('Iniciando PSQ...');
 
@@ -30,6 +40,15 @@ const client = new Client({
 });
 
 client.commands = new Collection();
+
+// ==========================================
+// CONFIGURACIÓN DEL SISTEMA DE XP
+// ==========================================
+
+const XP_COOLDOWN = 60 * 1000;
+
+// Control de cooldown por servidor y usuario.
+const xpCooldowns = new Map();
 
 // ==========================================
 // PERMISOS DE LOS COMANDOS
@@ -48,7 +67,8 @@ const commandPermissions = {
     warnings: 'moderation.logs',
     modlogs: 'moderation.logs',
     lock: 'moderation.lock',
-    unlock: 'moderation.unlock'
+    unlock: 'moderation.unlock',
+    config: 'bot.configure'
 };
 
 // ==========================================
@@ -103,7 +123,7 @@ const commandsDirectory = path.join(process.cwd(), 'commands');
 await loadCommands(commandsDirectory);
 
 // ==========================================
-// EVENTOS PRINCIPALES
+// BOT LISTO
 // ==========================================
 
 client.once('clientReady', () => {
@@ -144,12 +164,16 @@ client.on('interactionCreate', async interaction => {
             });
         }
 
-        // Obtener el miembro que ejecuta el comando.
+        // Los comandos públicos no necesitan rango PSQ.
+        if (command.public === true) {
+            await command.execute(interaction, logger);
+            return;
+        }
+
         const member = await interaction.guild.members.fetch(
             interaction.user.id
         );
 
-        // Identificar el rango de PSQ.
         const rank = getMemberRank(member);
 
         if (!rank) {
@@ -163,11 +187,9 @@ client.on('interactionCreate', async interaction => {
             });
         }
 
-        // Obtener el permiso requerido por el comando.
         const requiredPermission =
             commandPermissions[interaction.commandName];
 
-        // Los comandos sin permiso configurado quedan bloqueados.
         if (!requiredPermission) {
             logger.warning(
                 `El comando /${interaction.commandName} no tiene permisos configurados.`
@@ -179,7 +201,6 @@ client.on('interactionCreate', async interaction => {
             });
         }
 
-        // Comprobar el permiso del rango.
         if (!hasPermission(member, requiredPermission)) {
             logger.warning(
                 `${interaction.user.tag} (${rank}) intentó utilizar /${interaction.commandName} sin autorización.`
@@ -195,7 +216,6 @@ client.on('interactionCreate', async interaction => {
             `${interaction.user.tag} ejecutó /${interaction.commandName} | Rango: ${rank} | Permiso: ${requiredPermission}`
         );
 
-        // Ejecutar el comando autorizado.
         await command.execute(interaction, logger);
 
     } catch (error) {
@@ -217,6 +237,100 @@ client.on('interactionCreate', async interaction => {
 });
 
 // ==========================================
+// SISTEMA DE EXPERIENCIA, NIVELES Y ACTIVIDAD
+// ==========================================
+
+client.on('messageCreate', async message => {
+    try {
+        // Ignorar mensajes privados y bots.
+        if (!message.guild || message.author.bot) return;
+
+        // Ignorar mensajes completamente vacíos.
+        if (
+            !message.content.trim() &&
+            message.attachments.size === 0
+        ) {
+            return;
+        }
+
+        // Registrar actividad de mensajes.
+        // Cuenta mensajes aunque no generen XP por cooldown.
+        recordMessage(
+            message.guild.id,
+            message.author.id
+        );
+
+        // Los mensajes cortos cuentan para actividad,
+        // pero no generan XP.
+        if (message.content.trim().length < 3) return;
+
+        const cooldownKey =
+            `${message.guild.id}-${message.author.id}`;
+
+        const now = Date.now();
+        const lastMessageTime = xpCooldowns.get(cooldownKey);
+
+        // Aplicar cooldown de 60 segundos.
+        if (
+            lastMessageTime &&
+            now - lastMessageTime < XP_COOLDOWN
+        ) {
+            return;
+        }
+
+        // Guardar el momento del mensaje.
+        xpCooldowns.set(cooldownKey, now);
+
+        // Entregar entre 15 y 25 XP.
+        const earnedXp = randomInt(15, 26);
+
+        const result = addXp(
+            message.guild.id,
+            message.author.id,
+            earnedXp
+        );
+
+        logger.info(
+            `${message.author.tag} recibió ${earnedXp} XP | Nivel ${result.level} | Servidor: ${message.guild.name}`
+        );
+
+        // Comprobar si subió de nivel.
+        if (result.leveledUp) {
+            logger.success(
+                `${message.author.tag} alcanzó el nivel ${result.level}.`
+            );
+
+            const config = getGuildConfig(message.guild.id);
+
+            if (!config.levelChannelId) return;
+
+            const levelChannel = await message.guild.channels.fetch(
+                config.levelChannelId
+            ).catch(() => null);
+
+            if (
+                !levelChannel ||
+                typeof levelChannel.send !== 'function'
+            ) {
+                logger.warning(
+                    'No se encontró el canal de niveles configurado.'
+                );
+                return;
+            }
+
+            await levelChannel.send({
+                content: `🎉 ¡Felicidades ${message.author}! Has alcanzado el **nivel ${result.level}**.`
+            });
+        }
+
+    } catch (error) {
+        logger.error(
+            `Error en el sistema de XP y actividad: ${error.stack || error.message}`
+        );
+    }
+});
+
+// ==========================================
 // EVENTOS DEL SERVIDOR
 // ==========================================
 
@@ -232,16 +346,84 @@ client.on('guildDelete', guild => {
     );
 });
 
-client.on('guildMemberAdd', member => {
+// ==========================================
+// BIENVENIDAS
+// ==========================================
+
+client.on('guildMemberAdd', async member => {
     logger.event(
         `${member.user.tag} entró a ${member.guild.name}`
     );
+
+    try {
+        const config = getGuildConfig(member.guild.id);
+
+        if (!config.welcomeChannelId) return;
+
+        const channel = await member.guild.channels.fetch(
+            config.welcomeChannelId
+        ).catch(() => null);
+
+        if (!channel || typeof channel.send !== 'function') {
+            logger.warning(
+                'No se encontró el canal de bienvenida configurado.'
+            );
+            return;
+        }
+
+        await channel.send({
+            content: `¡Bienvenido/a ${member} a **${member.guild.name}**! 🎉`
+        });
+
+        logger.success(
+            `Bienvenida enviada para ${member.user.tag}`
+        );
+
+    } catch (error) {
+        logger.error(
+            `Error enviando bienvenida: ${error.stack || error.message}`
+        );
+    }
 });
 
-client.on('guildMemberRemove', member => {
+// ==========================================
+// DESPEDIDAS
+// ==========================================
+
+client.on('guildMemberRemove', async member => {
     logger.event(
         `${member.user.tag} salió de ${member.guild.name}`
     );
+
+    try {
+        const config = getGuildConfig(member.guild.id);
+
+        if (!config.goodbyeChannelId) return;
+
+        const channel = await member.guild.channels.fetch(
+            config.goodbyeChannelId
+        ).catch(() => null);
+
+        if (!channel || typeof channel.send !== 'function') {
+            logger.warning(
+                'No se encontró el canal de despedida configurado.'
+            );
+            return;
+        }
+
+        await channel.send({
+            content: `👋 **${member.user.username}** ha salido de **${member.guild.name}**.`
+        });
+
+        logger.success(
+            `Despedida enviada para ${member.user.tag}`
+        );
+
+    } catch (error) {
+        logger.error(
+            `Error enviando despedida: ${error.stack || error.message}`
+        );
+    }
 });
 
 // ==========================================
@@ -261,6 +443,11 @@ process.on('unhandledRejection', reason => {
 // ==========================================
 // CONEXIÓN CON DISCORD
 // ==========================================
+
+if (!process.env.DISCORD_TOKEN) {
+    logger.error('No se encontró DISCORD_TOKEN en el archivo .env');
+    process.exit(1);
+}
 
 client.login(process.env.DISCORD_TOKEN).catch(error => {
     logger.error(
