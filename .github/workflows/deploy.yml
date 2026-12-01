@@ -25,3 +25,5 @@ jobs:
           local_path: './*'
           remote_path: '/PSQ'
           sftp_only: true
+          rsyncArgs: '--exclude=node_modules --exclude=.git --exclude=.env --exclude=logs'
+
