@@ -9,7 +9,11 @@ import {
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
+import {
+    fileURLToPath,
+    pathToFileURL
+} from 'node:url';
+
 import { randomInt } from 'node:crypto';
 
 import logger from './logger.js';
@@ -19,14 +23,19 @@ import {
     hasPermission
 } from './utils/permissions.js';
 
-import {
-    getGuildConfig
-} from './utils/guildConfig.js';
+import { getGuildConfig } from './utils/guildConfig.js';
 
 import {
     addXp,
     recordMessage
 } from './utils/levelSystem.js';
+
+import {
+    handleMusicButton
+} from './utils/music/musicControls.js';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 logger.info('Iniciando PSQ...');
 
@@ -35,30 +44,21 @@ const client = new Client({
         GatewayIntentBits.Guilds,
         GatewayIntentBits.GuildMembers,
         GatewayIntentBits.GuildMessages,
-        GatewayIntentBits.MessageContent
+        GatewayIntentBits.MessageContent,
+        GatewayIntentBits.GuildVoiceStates
     ]
 });
 
 client.commands = new Collection();
 
-// ==========================================
-// CONFIGURACIÓN DEL SISTEMA DE XP
-// ==========================================
-
 const XP_COOLDOWN = 60 * 1000;
-
-// Control de cooldown por servidor y usuario.
 const xpCooldowns = new Map();
-
-// ==========================================
-// PERMISOS DE LOS COMANDOS
-// ==========================================
 
 const commandPermissions = {
     warn: 'moderation.warn',
     kick: 'moderation.kick',
     ban: 'moderation.ban',
-    unban: 'moderation.unban',
+    unban: 'moderation.ban',
     timeout: 'moderation.timeout',
     untimeout: 'moderation.untimeout',
     clear: 'moderation.clear',
@@ -67,13 +67,9 @@ const commandPermissions = {
     warnings: 'moderation.logs',
     modlogs: 'moderation.logs',
     lock: 'moderation.lock',
-    unlock: 'moderation.unlock',
+    unlock: 'moderation.lock',
     config: 'bot.configure'
 };
-
-// ==========================================
-// CARGAR COMANDOS
-// ==========================================
 
 async function loadCommands(directory) {
     if (!fs.existsSync(directory)) {
@@ -90,90 +86,140 @@ async function loadCommands(directory) {
 
         if (file.isDirectory()) {
             await loadCommands(fullPath);
+            continue;
+        }
 
-        } else if (file.name.endsWith('.js')) {
-            try {
-                const commandModule = await import(
-                    pathToFileURL(fullPath).href
+        if (!file.name.endsWith('.js')) continue;
+
+        try {
+            const commandModule = await import(
+                pathToFileURL(fullPath).href
+            );
+
+            const command = commandModule.default;
+
+            if (command?.data && command?.execute) {
+                client.commands.set(
+                    command.data.name,
+                    command
                 );
 
-                const command = commandModule.default;
-
-                if (command?.data && command?.execute) {
-                    client.commands.set(command.data.name, command);
-
-                    logger.success(
-                        `Comando cargado: /${command.data.name}`
-                    );
-                } else {
-                    logger.warning(`Comando inválido: ${file.name}`);
-                }
-
-            } catch (error) {
-                logger.error(
-                    `Error cargando ${file.name}: ${error.stack || error.message}`
+                logger.success(
+                    `Comando cargado: /${command.data.name}`
                 );
+            } else {
+                logger.warning(`Comando inválido: ${file.name}`);
             }
+        } catch (error) {
+            logger.error(
+                `Error cargando ${file.name}: ${error.stack || error.message}`
+            );
         }
     }
 }
 
-const commandsDirectory = path.join(process.cwd(), 'commands');
+await loadCommands(path.join(__dirname, 'commands'));
 
-await loadCommands(commandsDirectory);
-
-// ==========================================
-// BOT LISTO
-// ==========================================
+logger.info(
+    `Total de comandos cargados: ${client.commands.size}`
+);
 
 client.once('clientReady', () => {
-    logger.success(`PSQ conectado como ${client.user.tag}`);
-    logger.info(`Servidores conectados: ${client.guilds.cache.size}`);
-    logger.info(`Comandos disponibles: ${client.commands.size}`);
+    logger.success(
+        `PSQ conectado como ${client.user.tag}`
+    );
+
+    logger.info(
+        `Servidores conectados: ${client.guilds.cache.size}`
+    );
+
+    logger.info(
+        `Comandos disponibles: ${client.commands.size}`
+    );
 });
 
-// ==========================================
-// INTERACCIONES Y SEGURIDAD
-// ==========================================
+// INTERACCIONES
 
 client.on('interactionCreate', async interaction => {
+
+    // CONTROLES DE MÚSICA
+    if (
+        interaction.isButton() &&
+        interaction.customId.startsWith('psq_music:')
+    ) {
+        try {
+            await handleMusicButton(interaction);
+        } catch (error) {
+            logger.error(
+                `Error en control de música: ${error.stack || error.message}`
+            );
+
+            const response = {
+                content: '❌ No se pudo ejecutar ese control.'
+            };
+
+            if (interaction.deferred) {
+                await interaction.editReply(response).catch(() => {});
+            } else if (interaction.replied) {
+                await interaction.followUp({
+                    ...response,
+                    ephemeral: true
+                }).catch(() => {});
+            } else {
+                await interaction.reply({
+                    ...response,
+                    ephemeral: true
+                }).catch(() => {});
+            }
+        }
+
+        return;
+    }
+
+    // COMANDOS SLASH
     if (!interaction.isChatInputCommand()) return;
 
     logger.info(
         `Interacción recibida: /${interaction.commandName}`
     );
 
-    const command = client.commands.get(interaction.commandName);
+    const command = client.commands.get(
+        interaction.commandName
+    );
 
     if (!command) {
         logger.error(
             `No se encontró el comando: /${interaction.commandName}`
         );
 
-        return interaction.reply({
-            content: '❌ Este comando no está disponible.',
-            ephemeral: true
-        });
+        if (!interaction.replied && !interaction.deferred) {
+            await interaction.reply({
+                content: '❌ Este comando no está disponible.',
+                ephemeral: true
+            }).catch(() => {});
+        }
+
+        return;
     }
 
     try {
         if (!interaction.inGuild()) {
-            return interaction.reply({
+            await interaction.reply({
                 content: '❌ Este comando solo puede utilizarse dentro de un servidor.',
                 ephemeral: true
             });
+
+            return;
         }
 
-        // Los comandos públicos no necesitan rango PSQ.
+        // COMANDOS PÚBLICOS
         if (command.public === true) {
             await command.execute(interaction, logger);
             return;
         }
 
-        const member = await interaction.guild.members.fetch(
-            interaction.user.id
-        );
-
+        // SISTEMA DE RANGOS
+        const member = interaction.member;
         const rank = getMemberRank(member);
 
         if (!rank) {
@@ -181,35 +227,34 @@ client.on('interactionCreate', async interaction => {
                 `${interaction.user.tag} intentó utilizar /${interaction.commandName} sin rango PSQ.`
             );
 
-            return interaction.reply({
+            await interaction.reply({
                 content: '⛔ No tienes un rango autorizado para utilizar PSQ.',
                 ephemeral: true
             });
+
+            return;
         }
 
+        // PERMISOS
         const requiredPermission =
             commandPermissions[interaction.commandName];
 
         if (!requiredPermission) {
-            logger.warning(
-                `El comando /${interaction.commandName} no tiene permisos configurados.`
-            );
-
-            return interaction.reply({
-                content: '⛔ Este comando todavía no tiene permisos configurados en PSQ.',
+            await interaction.reply({
+                content: '⛔ Este comando no tiene permisos configurados en PSQ.',
                 ephemeral: true
             });
+
+            return;
         }
 
         if (!hasPermission(member, requiredPermission)) {
-            logger.warning(
-                `${interaction.user.tag} (${rank}) intentó utilizar /${interaction.commandName} sin autorización.`
-            );
-
-            return interaction.reply({
+            await interaction.reply({
                 content: '⛔ Tu rango de PSQ no tiene permiso para utilizar este comando.',
                 ephemeral: true
             });
+
+            return;
         }
 
         logger.info(
@@ -224,28 +269,31 @@ client.on('interactionCreate', async interaction => {
         );
 
         const response = {
-            content: '❌ Ha ocurrido un error al ejecutar este comando.',
-            ephemeral: true
+            content: '❌ Ha ocurrido un error al ejecutar este comando.'
         };
 
-        if (interaction.replied || interaction.deferred) {
-            await interaction.followUp(response).catch(() => {});
+        if (interaction.deferred) {
+            await interaction.editReply(response).catch(() => {});
+        } else if (interaction.replied) {
+            await interaction.followUp({
+                ...response,
+                ephemeral: true
+            }).catch(() => {});
         } else {
-            await interaction.reply(response).catch(() => {});
+            await interaction.reply({
+                ...response,
+                ephemeral: true
+            }).catch(() => {});
         }
     }
 });
 
-// ==========================================
-// SISTEMA DE EXPERIENCIA, NIVELES Y ACTIVIDAD
-// ==========================================
+// SISTEMA DE XP Y ACTIVIDAD
 
 client.on('messageCreate', async message => {
     try {
-        // Ignorar mensajes privados y bots.
         if (!message.guild || message.author.bot) return;
 
-        // Ignorar mensajes completamente vacíos.
         if (
             !message.content.trim() &&
             message.attachments.size === 0
@@ -253,15 +301,11 @@ client.on('messageCreate', async message => {
             return;
         }
 
-        // Registrar actividad de mensajes.
-        // Cuenta mensajes aunque no generen XP por cooldown.
         recordMessage(
             message.guild.id,
             message.author.id
         );
 
-        // Los mensajes cortos cuentan para actividad,
-        // pero no generan XP.
         if (message.content.trim().length < 3) return;
 
         const cooldownKey =
@@ -270,7 +314,6 @@ client.on('messageCreate', async message => {
         const now = Date.now();
         const lastMessageTime = xpCooldowns.get(cooldownKey);
 
-        // Aplicar cooldown de 60 segundos.
         if (
             lastMessageTime &&
             now - lastMessageTime < XP_COOLDOWN
@@ -278,10 +321,8 @@ client.on('messageCreate', async message => {
             return;
         }
 
-        // Guardar el momento del mensaje.
         xpCooldowns.set(cooldownKey, now);
 
-        // Entregar entre 15 y 25 XP.
         const earnedXp = randomInt(15, 26);
 
         const result = addXp(
@@ -294,19 +335,20 @@ client.on('messageCreate', async message => {
             `${message.author.tag} recibió ${earnedXp} XP | Nivel ${result.level} | Servidor: ${message.guild.name}`
         );
 
-        // Comprobar si subió de nivel.
         if (result.leveledUp) {
             logger.success(
                 `${message.author.tag} alcanzó el nivel ${result.level}.`
             );
 
-            const config = getGuildConfig(message.guild.id);
+            const config = getGuildConfig(
+                message.guild.id
+            );
 
             if (!config.levelChannelId) return;
 
-            const levelChannel = await message.guild.channels.fetch(
-                config.levelChannelId
-            ).catch(() => null);
+            const levelChannel = await message.guild.channels
+                .fetch(config.levelChannelId)
+                .catch(() => null);
 
             if (
                 !levelChannel ||
@@ -315,11 +357,12 @@ client.on('messageCreate', async message => {
                 logger.warning(
                     'No se encontró el canal de niveles configurado.'
                 );
+
                 return;
             }
 
             await levelChannel.send({
-                content: `🎉 ¡Felicidades ${message.author}! Has alcanzado el **nivel ${result.level}**.`
+                content: `🎉 ¡Felicidades ${message.author}! Has alcanzado el nivel **${result.level}**.`
             });
         }
 
@@ -330,25 +373,7 @@ client.on('messageCreate', async message => {
     }
 });
 
-// ==========================================
-// EVENTOS DEL SERVIDOR
-// ==========================================
-
-client.on('guildCreate', guild => {
-    logger.event(
-        `PSQ añadido a: ${guild.name} (${guild.id})`
-    );
-});
-
-client.on('guildDelete', guild => {
-    logger.warning(
-        `PSQ salió de: ${guild.name} (${guild.id})`
-    );
-});
-
-// ==========================================
 // BIENVENIDAS
-// ==========================================
 
 client.on('guildMemberAdd', async member => {
     logger.event(
@@ -358,16 +383,26 @@ client.on('guildMemberAdd', async member => {
     try {
         const config = getGuildConfig(member.guild.id);
 
-        if (!config.welcomeChannelId) return;
+        if (!config.welcomeChannelId) {
+            logger.warning(
+                'No hay canal de bienvenida configurado.'
+            );
 
-        const channel = await member.guild.channels.fetch(
-            config.welcomeChannelId
-        ).catch(() => null);
+            return;
+        }
 
-        if (!channel || typeof channel.send !== 'function') {
+        const channel = await member.guild.channels
+            .fetch(config.welcomeChannelId)
+            .catch(() => null);
+
+        if (
+            !channel ||
+            typeof channel.send !== 'function'
+        ) {
             logger.warning(
                 'No se encontró el canal de bienvenida configurado.'
             );
+
             return;
         }
 
@@ -386,9 +421,7 @@ client.on('guildMemberAdd', async member => {
     }
 });
 
-// ==========================================
 // DESPEDIDAS
-// ==========================================
 
 client.on('guildMemberRemove', async member => {
     logger.event(
@@ -398,16 +431,26 @@ client.on('guildMemberRemove', async member => {
     try {
         const config = getGuildConfig(member.guild.id);
 
-        if (!config.goodbyeChannelId) return;
+        if (!config.goodbyeChannelId) {
+            logger.warning(
+                'No hay canal de despedida configurado.'
+            );
 
-        const channel = await member.guild.channels.fetch(
-            config.goodbyeChannelId
-        ).catch(() => null);
+            return;
+        }
 
-        if (!channel || typeof channel.send !== 'function') {
+        const channel = await member.guild.channels
+            .fetch(config.goodbyeChannelId)
+            .catch(() => null);
+
+        if (
+            !channel ||
+            typeof channel.send !== 'function'
+        ) {
             logger.warning(
                 'No se encontró el canal de despedida configurado.'
             );
+
             return;
         }
 
@@ -426,9 +469,21 @@ client.on('guildMemberRemove', async member => {
     }
 });
 
-// ==========================================
+// EVENTOS DEL SERVIDOR
+
+client.on('guildCreate', guild => {
+    logger.event(
+        `PSQ añadido a: ${guild.name} (${guild.id})`
+    );
+});
+
+client.on('guildDelete', guild => {
+    logger.warning(
+        `PSQ salió de: ${guild.name} (${guild.id})`
+    );
+});
+
 // ERRORES
-// ==========================================
 
 client.on('error', error => {
     logger.error(error.stack || error.message);
@@ -440,12 +495,19 @@ process.on('unhandledRejection', reason => {
     );
 });
 
-// ==========================================
-// CONEXIÓN CON DISCORD
-// ==========================================
+process.on('uncaughtException', error => {
+    logger.error(
+        `Excepción no capturada: ${error.stack || error.message}`
+    );
+});
+
+// INICIO
 
 if (!process.env.DISCORD_TOKEN) {
-    logger.error('No se encontró DISCORD_TOKEN en el archivo .env');
+    logger.error(
+        'No se encontró DISCORD_TOKEN en las variables de entorno.'
+    );
+
     process.exit(1);
 }
 
