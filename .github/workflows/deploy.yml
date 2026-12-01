@@ -1,4 +1,5 @@
 
+
 name: Actualizar PSQ en ACLClouds
 
 on:
@@ -15,6 +16,24 @@ jobs:
       - name: Descargar codigo de GitHub
         uses: actions/checkout@v4
 
+      - name: Preparar archivos limpios
+        shell: bash
+        run: |
+          rm -rf .deploy
+          mkdir -p .deploy
+
+          tar \
+            --exclude='./.git' \
+            --exclude='./.github' \
+            --exclude='./.deploy' \
+            --exclude='./.env' \
+            --exclude='./.env.*' \
+            --exclude='node_modules' \
+            --exclude='*/node_modules' \
+            --exclude='logs' \
+            --exclude='*/logs' \
+            -cf - . | tar -xf - -C .deploy
+
       - name: Subir PSQ mediante SFTP
         uses: wlixcc/SFTP-Deploy-Action@v1.2.6
         with:
@@ -22,8 +41,7 @@ jobs:
           port: ${{ secrets.SFTP_PORT }}
           username: ${{ secrets.SFTP_USERNAME }}
           password: ${{ secrets.SFTP_PASSWORD }}
-          local_path: './*'
+          local_path: './.deploy/*'
           remote_path: '/PSQ'
           sftp_only: true
-          rsyncArgs: '--exclude=node_modules --exclude=.git --exclude=.env --exclude=logs'
 
